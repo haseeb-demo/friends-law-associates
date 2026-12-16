@@ -1,0 +1,105 @@
+{
+  "longitude": 74.374921,
+  "input_id": "e4107482-a9ff-470e-a188-58dc42adaf87",
+  "link": "https://www.google.com/maps/place/Friends+Law+Associates/data=!4m7!3m6!1s0x3919058a23934f7f:0x8eb4fa646a55b38a!8m2!3d31.4943953!4d74.374921!16s%2Fg%2F11s8dmtxwz!19sChIJf0-TI4oFGTkRirNVamT6tI4?authuser=0&hl=en&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+  "cid": "10283119158381360010",
+  "title": "Friends Law Associates",
+  "categories": [
+    "Law firm"
+  ],
+  "category": "Law firm",
+  "address": "Office# 07 1st Floor, Friends Law Associates, Gold Palace Plaza, Walton Rd, Super Town Lahore, Pakistan",
+  "open_hours": {
+    "Friday": [
+      "10 AM–10 PM"
+    ],
+    "Monday": [
+      "10 AM–10 PM"
+    ],
+    "Saturday": [
+      "10 AM–10 PM"
+    ],
+    "Sunday": [
+      "Closed"
+    ],
+    "Thursday": [
+      "10 AM–10 PM"
+    ],
+    "Tuesday": [
+      "10 AM–10 PM"
+    ],
+    "Wednesday": [
+      "10 AM–10 PM"
+    ]
+  },
+  "popular_times": {},
+  "web_site": "",
+  "phone": "+92 343 4900990",
+  "plus_code": "F9VF+QX Lahore, Pakistan",
+  "review_count": 1,
+  "review_rating": 5,
+  "reviews_per_rating": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 1
+  },
+  "latitude": 31.494395299999997,
+  "longtitude": 74.374921,
+  "status": "",
+  "description": "",
+  "reviews_link": "",
+  "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLenjmDJRuatBeItc1Gx-8WAos6S0U7Ad_WZEhg_CDNmVaMvyjFl0YFmTBGpYJvIgEvNqq-SUZHKXyBLBamiy9Cu76mf482VgPy-ly8xiJ1wtNmP1WIsAUyqfaqgiGg_Uy84FabP=w408-h488-k-no",
+  "timezone": "Asia/Karachi",
+  "price_range": "",
+  "data_id": "0x3919058a23934f7f:0x8eb4fa646a55b38a",
+  "street_view_url": "",
+  "place_id": "ChIJf0-TI4oFGTkRirNVamT6tI4",
+  "images": [],
+  "reservations": null,
+  "order_online": null,
+  "menu": {
+    "link": "",
+    "source": ""
+  },
+  "owner": {
+    "id": "116531002749207402666",
+    "name": "Friends Law Associates (Owner)",
+    "link": "https://www.google.com/maps/contrib/116531002749207402666"
+  },
+  "complete_address": {
+    "borough": "Super Town",
+    "street": "Office# 07 1st Floor, Gold Palace Plaza, Walton Rd",
+    "city": "Lahore",
+    "postal_code": "",
+    "state": "",
+    "country": "PK"
+  },
+  "credit_cards_accepted": null,
+  "about": null,
+  "user_reviews": [
+    {
+      "Name": "RAja G",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjW5vre-QpR_aI-oldzf-t3kYxHGHIrL8sx-JUYn-exE-cOdgQFk=s120-c-rp-mo-ba12-br100",
+      "Rating": 5,
+      "Description": "",
+      "Images": null,
+      "When": "3 years ago",
+      "review_id": "ChZDSUhNMG9nS0VJQ0FnSURsa1lIN1VBEAE",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/112490236538862463280/reviews?hl=en-US",
+      "posted_at_unix_micros": 1701512582806553,
+      "updated_at_unix_micros": 1701512582806553,
+      "language": "",
+      "translated_lang": "",
+      "text_original": "",
+      "text_translated": "",
+      "published_at": "2023-12-02T10:23:02.806553Z"
+    }
+  ],
+  "user_reviews_extended": null,
+  "emails": null
+}
